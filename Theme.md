@@ -13,7 +13,7 @@
 ### Physicality has been abandoned, godhood has been achieved. 
 
 ## **Who's really in control here**
-### Who's to say. The Wired? maybe Lain? maybe both? 
+### Who's to say. Could it be the girl plastered all over the walls? 
 
 ## **How do people interact with this location before the player arrives?**
 ### Normally an electronics research facility where great strides in technological progress are made 

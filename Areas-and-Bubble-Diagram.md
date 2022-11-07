@@ -24,18 +24,23 @@ The level properly begins, the player defeats the enemies that killed the person
 ***
 
 # Area 4: Floor 1
-## Narrative:
-## Gameplay:
+## Narrative: An odd set of examination rooms, could the experiments that roam these halls stem from here?
+## Gameplay: A standard combat affaire, player must fight their way to open the door to the stairs leading to the second floor.
+
+***
 
 # Area 5: Floor 2
-## Narrative:
-## Gameplay:
+## Narrative: A test chamber with a puzzle that leads to the next set of stairs 
+## Gameplay: A puzzle section with limited enemies... teleporter time?!?! 
+
+***
+
 # Area 6: Floor 3
-## Narrative:
-## Gameplay:
+## Narrative: A room adorned with images of a girl... does she have something to do with this?
+## Gameplay: The grand finale! A mix of the puzzle and combat leading back up to the top!
 
 ***
 
 # Area 7: Final chamber and exit
-## Narrative:
-## Gameplay:
+## Narrative: Player opens the door from the beginning, leading into a large hall with hundreds of TV screens showing images of the girl seen before with the words "Have you seen Lain?" scribed under each.
+## Gameplay: Straight shot to the end with one final set piece

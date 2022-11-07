@@ -13,11 +13,15 @@
 ## Narrative and gameplay:
 ### A slow, safe elevator ride that allows the player to see the whole level, what they'll go up against and some other spooky set pieces. 
 
+***
+
 # Area 3: Ground floor
 ## Narrative:
 ### The player encounters the first set of enemies, the floor is stained with blood and the key to the door at the top is lying next to a dead body. Just what the hell happened here?
 ##Gameplay: 
 The level properly begins, the player defeats the enemies that killed the person holding the key and begins their trek back up... it seems the elevator was a one way street.
+
+***
 
 # Area 4: Floor 1
 ## Narrative:

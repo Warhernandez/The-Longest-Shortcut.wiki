@@ -4,7 +4,7 @@
 # Area 1: Top landing
 ## Narrative: 
 ### The player is dropped in front of a large, foreboding door- a door that leads to the exit, but the player doesn't know it yet. With the stairs blocked off, the player must take the elevator down...
-##Gameplay:
+## Gameplay:
 ### The level will come full circle with this area eventually, for now, this area is meant to make the player wonder. What is behind that door?!
 
 ***

@@ -16,7 +16,8 @@
 ***
 
 ## Melee - Ogre
-### 
+### It may be cheating to classify an Ogre as a melee attacker, but they're a bit beefier and suit the frontline well than a zombie. 
+![image](https://user-images.githubusercontent.com/90418549/202066681-c72e0a8a-eb2e-4e19-b4f0-d63d04dc1fcb.png)
 
 ***
 

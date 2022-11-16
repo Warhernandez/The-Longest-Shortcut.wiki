@@ -16,8 +16,8 @@
 ***
 
 ## Melee - Ogre
-### It may be cheating to classify an Ogre as a melee attacker, but they're a bit beefier and suit the frontline well than a zombie. 
-![image](https://user-images.githubusercontent.com/90418549/202066681-c72e0a8a-eb2e-4e19-b4f0-d63d04dc1fcb.png)
+### It may be cheating to classify an Ogre as a melee attacker, but they're a bit beefier and suit the frontline well than a zombie. They can rack up damage from long range with their grenade launcher, but their attacks are well telegraphed which a skilled player can use to their advantage. One interesting quirk of the ogres is that their rocket launcher and wide attacks can make them easily hurt other monsters and cause them to fight amongst themselves. Spacing groups of ogres will be key!
+![image](https://user-images.githubusercontent.com/90418549/202067298-7883f671-66dd-466b-9015-8e0701c75e42.png)
 
 ***
 

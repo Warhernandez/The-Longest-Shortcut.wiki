@@ -1,1 +1,1 @@
-Welcome to the Single-Player-Quake-Map wiki!
+Welcome to The Longest Shortcut Quake-Map wiki!

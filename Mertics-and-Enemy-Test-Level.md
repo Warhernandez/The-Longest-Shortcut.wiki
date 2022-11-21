@@ -1,5 +1,4 @@
-# UNDER CONSTRUCTION!
-# Enemy Test Metrics
+# Enemy Test and Metrics
 ![image](https://user-images.githubusercontent.com/90418549/202066314-8f5e1e5f-c275-4df3-bc24-e928fb905b46.png)
 Seeing as enemy placement and concentration will make or break the level, I found it important to test how enemies felt to fight against in a variety of situations. My findings are detailed below:
 

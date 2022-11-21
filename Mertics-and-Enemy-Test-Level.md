@@ -23,3 +23,17 @@ It may be cheating to classify an Ogre as a melee attacker, but they're a bit be
 The Shambler is one of the more formidable enemies found in quake, with devastating physical and ranged attacks. These enemies are tough to deal with, and should be used sparingly. they could make for an interesting "miniboss" of sorts as they take quite a bit to take down. they are accented well by other weaker enemies. any more than two was found to be a little too much to deal with.
 ***
 
+# Stage Metrics:
+* Minimum path width - 2 units (paths will be way wider)
+* standard path width - 3-5 units
+* door width - 2 units
+* Half cover height - 2 units
+* Full cover height - 3 units
+* Easy jump height - 1 unit
+* Max jump height - 2 units
+* Easy jump length - 2 units 
+* Hard jump length - 4 units 
+* standard room height - 15-20 units
+* small room height - 1--15 units
+* long room length - 25-30 units
+* short room length - 15-20 units

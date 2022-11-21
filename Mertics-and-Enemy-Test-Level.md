@@ -23,7 +23,6 @@ It may be cheating to classify an Ogre as a melee attacker, but they're a bit be
 ***
 
 ## Heavy - Shambler
-### 
-
+The Shambler is one of the more formidable enemies found in quake, with devastating physical and ranged attacks. These enemies are tough to deal with, and should be used sparingly. they could make for an interesting "miniboss" of sorts as they take quite a bit to take down. they are accented well by other weaker enemies. any more than two was found to be a little too much to deal with.
 ***
 
